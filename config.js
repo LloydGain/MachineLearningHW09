@@ -1,6 +1,6 @@
 window.FONT_DATA_CONFIG = {
     owner: "LloydGain",
-    repo: "MachineLearning09",
+    repo: "MachineLearningHW09",
     branch: "main",
     datasetPath: "font_dataset",
     neatFolder: "工整",
